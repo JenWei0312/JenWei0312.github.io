@@ -17,6 +17,7 @@ Currently, my technical writing is primarily hosted on 🤗 [Hugging Face Hub](h
 ### 🚀 Featured Original Research
 
 - `[Original Research]` `[Post-Mortem]` [Hopper: The Optimizer That Learns Parallelism 2x Faster Than Adam](https://huggingface.co/blog/bird-of-paradise/training-rl-with-muon-3) — *A novel optimizer I developed from scratch specifically to handle the unique optimization landscapes of Reinforcement Learning. Includes a breakdown of its 2x training acceleration over Adam and post-mortem insights into its development.*
+- `[Original Research]` `[Post-Mortem]` [Field Notes: Why Muon "Hollows Out" in RL (and What We Plan To DO Next)](https://huggingface.co/blog/bird-of-paradise/training-rl-with-muon-2) and [Field Notes: The Dilemma of Training Reasoning with Muon](https://huggingface.co/blog/bird-of-paradise/training-rl-with-muon-1)
 - `[Ablation]` `[Post-Mortem]` [When Memory Meets Memory: Engram on Transformers vs GDN Hybrids](https://medium.com/when-memory-meets-memory-engram-on-transformers-vs-gdn-hybrids-6dbefa1b6d23) — *Integrating DeepSeek's Engram module into OLMo-core for a 2x2 architectural study. Includes a post-mortem on how a silent execution bug mimicked a false architectural gap.*
 
 <br>
