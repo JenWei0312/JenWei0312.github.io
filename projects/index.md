@@ -12,6 +12,11 @@ show_layout_title: false
 
 My work is available primarily through the [GitHub](https://github.com/JenWei0312) and 🤗 [Hugging Face Hub](https://huggingface.co/bird-of-paradise). These projects range from first-principles implementations of modern AI systems to original research on optimization, memory, and training dynamics.
 
+**Scaling Orthogonal Optimizers: Muon & Dion3 (PyTorch Con 2026)**
+
+An end-to-end integration of $O(n^3)$ orthogonal optimizers into PyTorch's FSDP2 distributed training stack, and the subject of my [PyTorch Con 2026 presentation](https://events.linuxfoundation.org/pytorch-conference-north-america/program/schedule/). This project bridged the gap between academic theory and production deployment by resolving severe framework-level API collisions, including diagnosing and patching a silent tensor-aliasing memory leak during Distributed Checkpoint (DCP) recovery.
+
+The resulting integration for AI2's `olmo-core` (PR #919) successfully scales megabatched, fractional Gram Newton-Schulz updates across HSDP meshes. It proves that orthogonal optimizers can survive aggressive FP8 mixed-precision quantization and cluster node failures without losing their convergence advantage over standard AdamW. [››](https://github.com/allenai/Olmo-core/pull/919)
 <br>
 
 **Muon-Based Optimization for GRPO**
