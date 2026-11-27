@@ -29,7 +29,7 @@ My focus is on **first-principles design** and **efficient execution**, bridging
 
 **🔍 Research & Open Collaboration**
 
-If you’re working on **optimizers, reinforcement learning for reasoning, or distributed model training**, I’m open to collaborations that push boundaries.
+If you’re working on **foundational models, reinforcement learning for reasoning, or distributed model training**, I’m open to collaborations that push boundaries.
 I bring a hands-on approach — combining implementation, experimentation, and interpretability.
 
 ---
